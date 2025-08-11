@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx prisma generate:*)",
+      "Bash(del \"D:\\herbario-app\\src\\app\\(protected)\\dashboard\\data.json\")",
+      "Bash(powershell:*)",
+      "Bash(cat:*)",
+      "Bash(npm run dev:*)",
+      "Bash(ren:*)",
+      "Bash(npx shadcn@latest add:*)",
+      "Bash(rm:*)",
+      "Bash(npx prisma:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run build:*)",
+      "Bash(npx next build:*)",
+      "Bash(mkdir:*)",
+      "Bash(node:*)",
+      "Bash(del migrate-images.js)",
+      "Bash(del check-images.js)",
+      "Bash(del \"D:\\herbario-app\\src\\app\\(protected)\\dashboard\\data.json\")",
+      "Bash(curl:*)",
+      "Bash(npm start)"
+    ],
+    "deny": []
+  }
+}
